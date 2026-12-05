@@ -8,6 +8,15 @@ If a note contains kill myself, suicide, want to die, or end my life, the note i
 
 The page is blush ground with the day number in navy. A control switches dark and light ground in the browser.
 
+Website: https://imrandev.bd
+
+## Features
+
+- **The household desk.** Set the one date. Add a log with a mood score and sleep hours. Read the filed day number, the calendar, and notices when a filing changes. Download your own rows as CSV. The guide on the desk restates the filing rule in plain language.
+- **DAY_NUMBER.** Saving a log queues a job. When the queue runs, and dayEnabled is on, the job writes the whole days between the count-from date and the log date. If the mood score is 0, 1, or 2, it also writes Contact your clinician. Other scores leave that line absent.
+- **The office.** Admins manage accounts, roles, the journal, quotes, plans, and the dayEnabled flag. Staff can work the ledgers and run the queue. Staff server actions refuse role edits and user deletion.
+- **What it does.** A count-from date, logs, a day-number job, a CSV, and an office for the people who run the install.
+
 ## Stack
 
 Next.js 15 App Router, TypeScript, Tailwind, ESLint, Prisma with SQLite at `prisma/dev.db`, bcryptjs password hashes, and jose HS256 sessions in an httpOnly cookie. Middleware guards the desk, the office, and the CSV routes. Roles are ADMIN, STAFF, and USER. Staff server actions refuse role edits and user deletion.
